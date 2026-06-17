@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hz_gg_put_json_rows",
+  "source_file": "macros/haziris_google.sas",
+  "source_blob_sha": "6d9939676b6f48dca16416f42b880288c291017c",
+  "source_commit": "a018606a79e167c78a7b0aed0f47e8385b8684e9",
+  "tier": "real_data",
+  "notes": "Exercises the library's own %hz_gg_put column formatter (lifted verbatim into autoexec.sas) over the hz_gg_area example dataset (Year/Sales/Expenses/Profit). Streams the per-row JSON array body that the hz_gg_* chart macros feed to arrayToDataTable(), via an implicit SET loop writing to a relative FILE= path. char cols use type=2 (quoted), numeric cols type=1 (BEST12.)."
+}

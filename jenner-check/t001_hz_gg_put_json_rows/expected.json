@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-17T21:11:46Z",
+  "_captured_run_id": "r_019ed76cd9587bf1a2561d98b217cbe6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 4 rows from DATALINES.",
+    "NOTE: Writing to fileref hz_gg_area_rows.json",
+    "NOTE: DATA _null_ completed. Output written to fileref hz_gg_area_rows.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
